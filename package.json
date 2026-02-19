@@ -8,13 +8,14 @@
     "start": "next start"
   },
   "dependencies": {
+    "@tailwindcss/postcss": "^4.2.0",
     "@vercel/blob": "latest",
+    "autoprefixer": "latest",
+    "lucide-react": "latest",
     "next": "latest",
+    "postcss": "latest",
     "react": "latest",
     "react-dom": "latest",
-    "tailwindcss": "latest",
-    "autoprefixer": "latest",
-    "postcss": "latest",
-    "lucide-react": "latest"
+    "tailwindcss": "latest"
   }
 }
